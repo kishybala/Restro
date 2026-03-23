@@ -1,0 +1,175 @@
+
+* {
+  padding: 0;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+}
+
+
+.wrapper {
+  width: 100%;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+}
+
+.nav-container img {
+  width: 280px;
+  height: 150px;
+}
+
+.nav-container .links a {
+  font-size: 1.3rem;
+  color: black;
+  text-decoration: none;
+  margin: 0 20px;
+}
+
+.nav-container .links a:hover {
+  color: gray;
+}
+
+.nav-container .search {
+  width: 320px;
+  height: 40px;
+  display: flex;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid gray;
+}
+
+.nav-container .search input {
+  width: 100%;
+  padding-left: 15px;
+  border: none;
+  outline: none;
+}
+
+
+.landingpage {
+  background-image: url(/home/navgurukul/Documents/Namak_swad_anusar/Restro/public/back.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.landingpage .content {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+}
+
+.heading {
+  max-width: 460px;
+}
+
+.heading h3 {
+  color: red;
+  font-size: 1.6rem;
+}
+
+.heading h1 {
+  font-size: 3.5rem;
+}
+
+.heading p {
+  font-size: 1.2rem;
+}
+
+.heading button {
+  width: 220px;
+  height: 50px;
+  margin-top: 20px;
+  cursor: pointer;
+  background: black;
+  color: white;
+  border-radius: 20px;
+}
+
+.image img {
+  width: 700px;
+}
+
+
+.food-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+.cart-container{
+
+  width: 300px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.1);
+  margin: 30px;
+  
+}
+
+.food-card {
+  background: #a7d7b7;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.food-card:hover {
+  transform: translateY(-10px);
+}
+
+
+.food-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+
+.food-card p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+
+.food-card button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: black;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.food-card button:hover {
+  background: #ff4d4d;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+
+.cart-icon {
+  font-size: 1.3rem;
+  cursor: pointer;
+  position: relative;
+}
+
